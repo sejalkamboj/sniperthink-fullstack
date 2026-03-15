@@ -142,3 +142,6 @@ fileProcessingQueue.on('completed', (bullJob) => {
 });
 
 console.log('👷 File processing worker started. Waiting for jobs...');
+// Keep Render web service alive
+const http = require('http');
+http.createServer((req, res) => res.end('Worker running')).listen(process.env.PORT || 3001);
