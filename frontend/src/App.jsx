@@ -70,7 +70,7 @@ const HeroSection = () => {
 
 function App() {
   const [activeModal, setActiveModal] = useState(null);
-  const [activeStep, setActiveStep] = useState(0);
+  const [activeStep] = useState(0);
 
   return (
     <div className="app">

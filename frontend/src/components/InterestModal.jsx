@@ -4,7 +4,7 @@ import { useInterest } from '../hooks/useInterest';
 
 const InterestModal = ({ step, onClose }) => {
   const [form, setForm] = useState({ name: '', email: '' });
-  const { loading, success, error, message, submit, reset } = useInterest();
+  const { loading, success, error, message, submit} = useInterest();
 
   useEffect(() => {
     const handleKey = (e) => e.key === 'Escape' && onClose();
